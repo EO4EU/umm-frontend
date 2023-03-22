@@ -1,0 +1,1 @@
+window.__RUNTIME_CONFIG__ = {"REACT_APP_KEYCLOAK_URL":"https://auth.apps.eo4eu.eu/auth/","REACT_APP_OPENID_CONNECT_URL":"https://auth.apps.eo4eu.eu/auth/realms/EO4EU/.well-known/openid-configuration","REACT_APP_REALM_NAME":"EO4EU","REACT_APP_CLIENT_ID":"umm_module","REACT_APP_API_ROOT_URI":"https://umm-api.apps.eo4eu.eu","REACT_APP_PRIMARY_COLOR":"418cc0","PORT":"3500"};
